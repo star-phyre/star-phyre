@@ -2,7 +2,7 @@
 - 👀 I’m interested in fullstack web development, python and golang
 - 🌱 I’m currently learning Javascript and react framework 
 - 💞️ I’m looking to collaborate on frontend, backend and fullstack projects
-- 📫 How to reach me. you can reach me via email- sassyuju@gmail.com, twitter- @uju01, linkedin- Uju okafor
+- 📫 How to reach me. you can reach me via email- sassyuju@gmail.com, twitter- @babygirl_uju, linkedin- Uju okafor
 
 <!---
 star-phyre/star-phyre is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
