@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @star-phyre
-- 👀 I’m interested in fullstack web development, python and golang
-- 🌱 I’m currently learning Javascript and react framework 
-- 💞️ I’m looking to collaborate on frontend, backend and fullstack projects
+- 👀 I’m interested in fullstack web development, python, c++ and golang
+- 🌱 I’m currently learning C++ and have previously learnt Javascript and react framework 
+- 💞️ I’m looking to collaborate on frontend, backend, fullstack and game development projects
 - 📫 How to reach me. you can reach me via email- sassyuju@gmail.com, twitter- @babygirl_uju, linkedin- Uju okafor
 
 <!---
